@@ -3,7 +3,7 @@
 A browser-based monthly roster tool for multi-brand, multi-process support teams. It generates a roster, checks it against coverage rules, flags conflicts, and shows what changes when someone becomes unavailable.
 
 **Live app:** PASTE_YOUR_GITHUB_PAGES_URL_HERE
-**Author:** YOUR_NAME · LinkedIn: PASTE_YOUR_LINKEDIN_URL_HERE
+**Author:** Mohammed Maaz Jatu · LinkedIn: https://www.linkedin.com/in/maaz-jatu-3a17192b3/
 
 ## Run it
 
