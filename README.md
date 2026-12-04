@@ -2,7 +2,7 @@
 
 A browser-based monthly roster tool for multi-brand, multi-process support teams. It generates a roster, checks it against coverage rules, flags conflicts, and shows what changes when someone becomes unavailable.
 
-**Live app:** (https://maaz-jatu.github.io/smart-roster-planner/)
+**Live app:** https://maaz-jatu.github.io/smart-roster-planner/
 **Author:** Mohammed Maaz Jatu · LinkedIn: https://www.linkedin.com/in/maaz-jatu-3a17192b3/
 
 ## Run it
